@@ -1951,6 +1951,10 @@ class LoopConfig(BaseActionConfig):
         populate_by_name=True,
     )
     loopType: LoopType | None = 'count'
+    graphControl: bool | None = False
+    """
+    Run the connected flow body over repeated visits instead of an action snapshot.
+    """
     """
     Type of loop
     """
